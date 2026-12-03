@@ -1,10 +1,10 @@
-# Terms & Conditions for “Pregnancy”
+# Terms & Conditions for “Malyatko: Pregnancy Tracker”
 
-_Last updated: November 4, 2026_
+_Last updated: December 3, 2026_
 
 ## Acceptance of Terms
 
-By downloading, installing, or using the “Pregnancy” mobile application (“the app”), you agree to be bound by these Terms & Conditions.
+By downloading, installing, or using the “Malyatko: Pregnancy Tracker” mobile application (“the app”), you agree to be bound by these Terms & Conditions.
 If you do not agree with these terms, please do not use the app.
 
 These Terms apply to all users, regardless of the app language.
@@ -13,12 +13,12 @@ These Terms apply to all users, regardless of the app language.
 
 ## Purpose of the App
 
-“Pregnancy” is designed to help you track your pregnancy — due-date and weekly fetal-development information, mom-care tools (Kegel exercises, weight tracking, measurements), a kick counter, a contraction timer, and a symptom/mood journal — based on information you enter.
+“Malyatko: Pregnancy Tracker” is designed to help you follow your pregnancy — due-date and weekly fetal-development information, a pregnancy calendar and journal, checklists, and tools such as a kick counter, a contraction timer, Kegel and breathing exercises, and weight, belly and blood-pressure tracking — based on information you enter.
 
 ### Medical Disclaimer
 
-“Pregnancy” **does not provide medical advice** and is **not a medical device**.
-All information displayed or stored in the app — including due-date estimates, weekly development content, and the contraction-timer guidance — is for **informational and organizational purposes only** and is not a substitute for care from a qualified healthcare professional.
+“Malyatko: Pregnancy Tracker” **does not provide medical advice** and is **not a medical device**.
+All information displayed or stored in the app — including due-date estimates, weekly development content, contraction-timer and kick-counter guidance, and blood-pressure readings — is for **informational and organizational purposes only** and is not a substitute for care from a qualified healthcare professional.
 
 Always consult your doctor, midwife, or other qualified healthcare provider regarding your pregnancy and health, and seek immediate medical attention for any pregnancy-related emergency. The developer is not responsible for any decisions made based on information stored or presented in the app.
 
@@ -37,7 +37,7 @@ By using the app, you agree to:
 
 ## Cost
 
-“Pregnancy” is free to download and use. The app does not offer in-app purchases, subscriptions, or advertising.
+“Malyatko: Pregnancy Tracker” is free to download and use. The app does not offer in-app purchases, subscriptions, or advertising.
 
 ---
 

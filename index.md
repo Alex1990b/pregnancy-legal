@@ -1,4 +1,4 @@
-# Pregnancy – Legal
+# Malyatko: Pregnancy Tracker – Legal
 
 ## iOS
 
